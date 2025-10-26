@@ -31,7 +31,7 @@ public class TicTacToe {
 
 			}
 			else {
-				System.out.println("Invaild move. Trt Again...");
+				System.out.println("Invaild move. Try Again...");
 			}
 		}
 		scanner.close();
